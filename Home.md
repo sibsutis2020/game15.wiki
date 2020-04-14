@@ -13,7 +13,7 @@
 На вход приложение принимает: нажатия курсором мыши в окне игры.
 ## OC, интерфейс и режим работы
 Приложение будет написано для ОС Windows и Linux и будет выполняться в отдельном окне в интерактивном режиме.
-[Образец](https://raw.githubusercontent.com/tokhirdzhon/game/ma..)
+[Образец](https://github.com/sibsutis2020/game15/blob/master/doc/image/sample.png)
 <a name="headers"/>
 
 ***
